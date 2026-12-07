@@ -293,6 +293,16 @@ Additional languages are planned after launch, ensuring wider accessibility and 
 - *Caption : 📆 Players receive 7 free tickets every week and will get a notification once their tickets are refilled.*
 ---
 
+### 📖 Developer Diaries - Currently - Rolora v2.1.4 (What's new v2.1.4)
+## 🎱 New-Cubes 🎱
+![Botanical](./docs/assets/v2.1.4/Botanical.png)
+![Elemental](./docs/assets/v2.1.4/Elemental.png)
+![Orbital](./docs/assets/v2.1.4/Orbital.png)	 
+- *Caption : 🎮 3 different cubes are to be included to game which means for each map a new cube will be added. 🎮*
+- *Caption : 🎮 These cubes has invisiblity feature in real-time 🌐 multiplayer. 🎮*
+- *Caption : 🎮 2 cube which are called Elemental & Orbital can protected agains to some obstacles.*
+---
+
 ### 📖 Developer Diaries - (Coming Soon)
 - **🧪☠️ NEW MAP - POISONED GALLERY 🧪☠️**
 - ![Poisoned](./docs/assets/Poisoned-1.png)
