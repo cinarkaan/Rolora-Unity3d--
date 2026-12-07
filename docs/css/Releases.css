@@ -1,0 +1,29 @@
+.screenshot-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  align-items: center;
+}
+
+.screenshot-gallery img {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  border-radius: 8px;
+}
+
+.screenshot-gallery img:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+  width: calc(50% - 8px);
+}
+
+@media (max-width: 600px) {
+  .screenshot-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .screenshot-gallery img:last-child:nth-child(odd) {
+    width: 100%;
+  }
+}
