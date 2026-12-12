@@ -208,12 +208,12 @@ if the player has been get ban to be stayed away for a hour , the player will be
 - **👤 Profile Colorful**  
   ![Profile Colorful1](./docs/assets/Colorful-Profile-1.png)  			
   ![Profile Colorful2](./docs/assets/Colorful-Profile-2.png)  			
-  ![Colorful_Flag_Selection](./docs/assets/Colorful_Flag_Selection.png)
+  ![Colorful_Flag_Selection](./docs/assets/Colorful_Flag_Selection-v2.1.4.png)
   ![Profile Ancient1](./docs/assets/Ancient-Profile-1.png)
   ![Profile Ancient2](./docs/assets/Ancient-Profile-2.png)
   ![Ancient_Flag_Selection](./docs/assets/Ancient_Flag_Selection.png)
   ![Profile Mystical1](./docs/assets/Mystical-Profile-1.png)
-  ![Profile Mystical2](./docs/assets/Mystical-Profile-2.png)
+  ![Profile Mystical2](./docs/assets/Mystical-Profile-2-v2.1.4.png)
   ![Mystical_Flag_Selection](./docs/assets/Mystical_Flag_Selection.png)
   *Caption: Material,frame,flag preview with stat modifiers.*
 
