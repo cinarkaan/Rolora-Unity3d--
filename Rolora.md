@@ -85,7 +85,7 @@ The colorful cube must reach the evacuation point by rolling onto tiles that mat
 ## 🕹️ Gameplay
 
 ## 🎮 Rolora Gameplay Teaser
-[![Rolora Gameplay Teaser](https://img.youtube.com/vi/qpzGk5XL7d8/maxresdefault.jpg)](https://youtu.be/qpzGk5XL7d8)
+[![Rolora Gameplay Teaser](https://img.youtube.com/vi/U665JAO8eUE/maxresdefault.jpg)](https://youtu.be/U665JAO8eUE)
 
 **🎯 Objective**  
 Roll the cube to the evacuation point. Each time the cube rolls, the face that becomes the bottom must match the tile color or state beneath it. Rolling onto a nonmatching tile deducts time or points depending on the mode.
